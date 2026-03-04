@@ -1,0 +1,116 @@
+/* Container général */
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  color: #f8f8f8;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Section About */
+.about-section {
+ background: linear-gradient(135deg, #6a0019, #3a0010);
+  color: white;
+  padding: 60px 0;
+}
+
+/* Titre de section */
+.section-title {
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 700;
+  font-size: 28px;
+  color: #ff4867;
+  margin-bottom: 30px;
+  letter-spacing: 2px;
+}
+
+/* Conteneur texte + image en flex */
+.about-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* Texte de présentation */
+.about-text {
+  flex: 1 1 55%;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #e1dede;
+}
+
+/* Liste des compétences */
+.about-text ul {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 15px;
+}
+
+.about-text ul li {
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+/* Highlight # */
+.highlight {
+  color: #ff4867;
+  font-weight: 700;
+}
+
+/* Image avatar */
+.about-image {
+  flex: 1 1 35%;
+  max-width: 280px;
+  position: relative;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 0 15px #ff4867, 0 0 30px #420b24;
+  object-fit: cover;
+  filter: drop-shadow(0 0 10px #ff4867);
+  position: relative;
+}
+
+/* Effet bande adhésive simulée */
+.about-image::before,
+.about-image::after {
+  content: '';
+  position: absolute;
+  width: 60px;
+  height: 15px;
+  background: #420b24;
+  border-radius: 6px;
+  box-shadow: 0 0 15px #ff4867;
+  z-index: 10;
+}
+
+.about-image::before {
+  top: -10px;
+  left: 15px;
+  transform: rotate(-5deg);
+}
+
+.about-image::after {
+  bottom: -10px;
+  right: 15px;
+  transform: rotate(5deg);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-content {
+    flex-direction: column;
+    align-items: center;
+  }
+  .about-text, .about-image {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+  .about-image {
+    margin-top: 30px;
+  }
+}
